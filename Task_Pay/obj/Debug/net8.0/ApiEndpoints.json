@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "SubscriptionsController",
+    "Method": "Auth",
+    "RelativePath": "api/Subscriptions/auth",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SubscriptionsController",
+    "Method": "CreatePlan",
+    "RelativePath": "api/Subscriptions/create-plan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SubscriptionsController",
+    "Method": "CreateSubscription",
+    "RelativePath": "api/Subscriptions/create-subscription",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "planId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TASK_Pay.Controllers.WebhookController",
+    "Method": "Receive",
+    "RelativePath": "webhook",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "System.Object",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

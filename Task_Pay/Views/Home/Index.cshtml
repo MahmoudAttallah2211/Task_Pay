@@ -1,0 +1,29 @@
+﻿@using System.Text.Json
+@model TASK_Pay.Models.SubscriptionViewModel
+
+@{
+    ViewBag.Title = "Paymob Subscription Test";
+}
+
+<h1>Paymob Subscription Test</h1>
+
+<h2>Plan</h2>
+<pre>
+@(Model.Plan != null
+        ? JsonSerializer.Serialize(Model.Plan, new JsonSerializerOptions { WriteIndented = true }) 
+        : "Plan not available")
+</pre>
+
+<h2>Subscription</h2>
+<pre>
+@(Model.Subscription != null
+        ? JsonSerializer.Serialize(Model.Subscription, new JsonSerializerOptions { WriteIndented = true }) 
+        : "Subscription not available")
+</pre>
+
+<h2>Suspended Subscription</h2>
+<pre>
+@(Model.Suspended != null
+        ? JsonSerializer.Serialize(Model.Suspended, new JsonSerializerOptions { WriteIndented = true }) 
+        : "Suspended info not available")
+</pre>
